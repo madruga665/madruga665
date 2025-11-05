@@ -1,17 +1,18 @@
 # Luciano Amâncio (**Madruga**) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40">
 
-![](https://komarev.com/ghpvc/?username=madruga665&color=fd418d)
+![Profile views](https://komarev.com/ghpvc/?username=madruga665&color=fd418d)
 
 - 🤓️ Olá meu nome é **Luciano Amâncio**, tenho 38 anos e sou desenvolvedor web!
 - 🎓 Estou cursando **Ciência da Computação** na Faculdade Descomplica!
-- 📫 Meu email é luciano.amancio@outlook.com, fique a vontade para entrar em contato.
+- 📫 Meu email é <luciano.amancio@outlook.com>, fique a vontade para entrar em contato.
 
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/luciano-amâncio/)
-[<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white">](https://www.instagram.com/madruga665/) 
+[<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white">](https://www.instagram.com/madruga665/)
 [<img src="https://img.shields.io/badge/portifolio-%237159?&style=for-the-badge&logo=github">](https://madruga665.vercel.app/)
 
 ---
-## **Linguagens e Tecnologias** <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32"> 
+
+## **Linguagens e Tecnologias** <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32">
 
 <div aling="left">
   <img src="https://img.shields.io/badge/git-F1502F.svg?&style=for-the-badge&logo=git&logoColor=white" />
@@ -22,8 +23,10 @@
   <img src="https://img.shields.io/badge/javascript-F0DB4F.svg?&style=for-the-badge&logo=javascript&logoColor=323330" />
   <img src="https://img.shields.io/badge/typescript-2F74C0.svg?&style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/react-61DBFB.svg?&style=for-the-badge&logo=react&logoColor=323330" />
+  <img src="https://img.shields.io/badge/tailwindcss-61DBFB.svg?&style=for-the-badge&logo=tailwindcss&logoColor=323330" />
   <img src="https://img.shields.io/badge/MySQL-00758F.svg?&style=for-the-badge&logo=MySQL&logoColor=white" />
   <img src="https://img.shields.io/badge/Mongodb-3FA037.svg?&style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/postgresql-3FA037.svg?&style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Nodejs-339933.svg?&style=for-the-badge&logo=node.js&logoColor=white" />
 </div>
 
