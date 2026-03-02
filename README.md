@@ -40,6 +40,3 @@
 
 [![wakatime](https://wakatime.com/badge/user/aa5f2a22-7fee-4dc5-b2ac-34791cf3e1ee.svg)](https://wakatime.com/@aa5f2a22-7fee-4dc5-b2ac-34791cf3e1ee)
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=madruga665&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=madruga665&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
