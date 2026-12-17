@@ -2,7 +2,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=madruga665&color=fd418d)
 
-- 🤓️ Olá meu nome é **Luciano Amâncio**, tenho 39 anos e sou desenvolvedor web!
+- 🤓️ Olá meu nome é **Luciano Amâncio**, tenho 40 anos e sou desenvolvedor web!
 - 🎓 Estou cursando **Ciência da Computação** na Faculdade Descomplica!
 - 📫 Meu email é <luciano.amancio@outlook.com>, fique a vontade para entrar em contato.
 
